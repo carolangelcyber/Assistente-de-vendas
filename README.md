@@ -1,8 +1,8 @@
-# Studio Jessica Anjos - Copiloto de Vendas com IA
+# Studio Jéssica Anjos - Copiloto de Vendas com IA
 
 ## Sobre o Projeto
 
-Este projeto foi desenvolvido para o Studio Jessica Anjos, localizado em São Paulo - SP.
+Este projeto foi desenvolvido para o Studio Jéssica Anjos, localizado em São Paulo - SP.
 
 A proposta é criar um Copiloto de Vendas com IA para auxiliar no atendimento de clientes interessadas em serviços de beleza, ajudando a identificar necessidades, sugerir procedimentos adequados e oferecer serviços complementares de forma natural.
 
